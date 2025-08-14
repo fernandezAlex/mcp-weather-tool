@@ -13,8 +13,8 @@ Un servidor MCP (Model Context Protocol) simple que permite consultar el clima d
 
 1. **Clona el repositorio:**
 ```bash
-git clone https://github.com/TU_USUARIO/mcp-test.git
-cd mcp-test
+git clone https://github.com/fernandezAlex/mcp-weather-tool.git
+cd mcp-weather-tool
 ```
 
 2. **Instala las dependencias:**
@@ -36,7 +36,7 @@ Añade esto a tu `claude_desktop_config.json`:
   "mcpServers": {
     "mcp-test": {
       "command": "node",
-      "args": ["/ruta/completa/a/mcp-test/dist/main.js"]
+      "args": ["/ruta/completa/a/mcp-weather-tool/dist/main.js"]
     }
   }
 }
@@ -56,7 +56,7 @@ Añade esto a tu `claude_desktop_config.json`:
 ## 🏗️ Estructura del Proyecto
 
 ```
-mcp-test/
+mcp-weather-tool/
 ├── main.ts          # Código fuente del servidor MCP
 ├── dist/            # Archivos compilados
 ├── package.json     # Dependencias del proyecto
@@ -70,10 +70,18 @@ mcp-test/
 - **MCP SDK** - Protocolo de comunicación con Claude
 - **Fetch API** - Llamadas HTTP a APIs externas
 
+## 👨‍💻 Autor
+
+**Alex Fernández** - Frontend Developer & Designer
+
+- 🌐 [GitHub](https://github.com/fernandezAlex)
+- 🔗 [LinkedIn](https://linkedin.com/in/alexfernandezarroyo)
+- 🌍 [Portfolio](https://afacreations.com)
+
 ## 📝 Licencia
 
 MIT License - Libre para uso personal y comercial
 
 ---
 
-**Desarrollado con ❤️ para la comunidad de Claude**
+**Desarrollado con ❤️ por [@fernandezAlex](https://github.com/fernandezAlex) para la comunidad de Claude**

@@ -18,7 +18,7 @@
 		"typescript",
 		"nodejs"
 	],
-	"author": "Tu Nombre",
+	"author": "Alex Fernández",
 	"license": "MIT",
 	"packageManager": "pnpm@10.14.0",
 	"dependencies": {
@@ -31,10 +31,10 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/TU_USUARIO/mcp-weather-tool.git"
+		"url": "https://github.com/fernandezAlex/mcp-weather-tool.git"
 	},
 	"bugs": {
-		"url": "https://github.com/TU_USUARIO/mcp-weather-tool/issues"
+		"url": "https://github.com/fernandezAlex/mcp-weather-tool/issues"
 	},
-	"homepage": "https://github.com/TU_USUARIO/mcp-weather-tool#readme"
+	"homepage": "https://github.com/fernandezAlex/mcp-weather-tool#readme"
 }
