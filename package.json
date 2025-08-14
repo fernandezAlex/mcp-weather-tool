@@ -1,0 +1,40 @@
+{
+	"name": "mcp-weather-tool",
+	"version": "1.0.0",
+	"description": "Un servidor MCP simple que permite consultar el clima de cualquier ciudad del mundo",
+	"main": "dist/main.js",
+	"type": "module",
+	"scripts": {
+		"build": "tsc",
+		"start": "node dist/main.js",
+		"dev": "tsx main.ts",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": [
+		"mcp",
+		"weather",
+		"claude",
+		"ai",
+		"typescript",
+		"nodejs"
+	],
+	"author": "Tu Nombre",
+	"license": "MIT",
+	"packageManager": "pnpm@10.14.0",
+	"dependencies": {
+		"@modelcontextprotocol/sdk": "^1.15.0",
+		"zod": "^4.0.17"
+	},
+	"devDependencies": {
+		"@types/node": "^24.2.1",
+		"typescript": "^5.0.0"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/TU_USUARIO/mcp-weather-tool.git"
+	},
+	"bugs": {
+		"url": "https://github.com/TU_USUARIO/mcp-weather-tool/issues"
+	},
+	"homepage": "https://github.com/TU_USUARIO/mcp-weather-tool#readme"
+}
